@@ -7,7 +7,8 @@
     "dev": "turbo run dev",
     "build": "turbo run build",
     "lint": "turbo run lint",
-    "test": "turbo run test"
+    "test": "turbo run test",
+    "build:packages": "pnpm --filter './packages/**' run build"
   },
   "devDependencies": {
     "turbo": "^2.0.0"
