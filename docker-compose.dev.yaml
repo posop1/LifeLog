@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    ports:
+      - '5432:5432'
+    container_name: lifeLog-postgres
+    networks:
+      - lifeLog
+    environment:
+      POSTGRES_USER: lifeLog
+      POSTGRES_PASSWORD: 1!QQQqqq
+      POSTGRES_DB: lifeLog
+
+networks:
+  lifeLog:
+
+volumes:
+  postgres:
